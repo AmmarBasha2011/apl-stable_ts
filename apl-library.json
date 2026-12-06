@@ -1,0 +1,20 @@
+{
+  "name": "stable_ts",
+  "package": "stable-ts",
+  "version": "1.0.0",
+  "title": "مكتبة stable_ts — مكتبة stable_whisper للغة APL للغة APL",
+  "description": "مكتبة stable_whisper للغة APL. كلمات عربية للغة APL تلف حزمة stable_whisper.",
+  "entry": "stable_ts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stable-ts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stable_ts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stable_ts"
+}
